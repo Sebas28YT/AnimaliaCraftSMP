@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facciones y Mobs — AnimaliaCraft SMP</title>
+  <link rel="icon" href="assets/icon.png" type="image/png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="assets/icon.png" alt="ACSMP Icon" onerror="this.style.display='none'" />
+      <span>ANIMALIA CRAFT SMP</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle">☰</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="lore.html">Lore y Mundo</a></li>
+      <li><a href="facciones.html" class="active">Facciones</a></li>
+      <li><a href="changelog.html">Novedades</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-banner">
+    <h1>FACCIONES Y CRIATURAS</h1>
+    <p>Conoce a las fuerzas militares de los supervivientes y las variantes biológicas de los infectados.</p>
+  </header>
+
+  <section class="section">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="survivors">Supervivientes</button>
+      <button class="filter-btn" data-filter="infected">Infectados</button>
+      <button class="filter-btn" data-filter="bosses">Jefes</button>
+    </div>
+
+    <div class="grid-3">
+      <article class="mc-card faction-card" data-category="survivors">
+        <img src="assets/mob-survivors.png" alt="Soldados Supervivientes" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag">SUPERVIVIENTES</span>
+          <h3>Soldados Tácticos</h3>
+          <p>Equipados con cascos de acero, audífonos tácticos y chalecos porta-placas. Patrullan zonas de riesgo y defienden perímetros en escuadrón.</p>
+        </div>
+      </article>
+
+      <article class="mc-card faction-card" data-category="survivors">
+        <img src="assets/mob-survivors.png" alt="Ciudadanos y Científicos" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag">SUPERVIVIENTES</span>
+          <h3>Ciudadanos, Granjeros y Científicos</h3>
+          <p>La columna vertebral de la civilización. Cultivan recursos como el limonero, investigan curas y colaboran según su nivel de confianza.</p>
+        </div>
+      </article>
+
+      <article class="mc-card faction-card" data-category="infected">
+        <img src="assets/mob-infected.png" alt="Soldado Infectado" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag tag-danger">INFECTADO</span>
+          <h3>Soldado Infectado</h3>
+          <p>Conserva su entrenamiento militar. Ejecuta embestidas rápidas con alerta visual (!) que aturden al objetivo al impactar.</p>
+        </div>
+      </article>
+
+      <article class="mc-card faction-card" data-category="infected">
+        <img src="assets/mob-infected.png" alt="Científico y Granjero Infectado" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag tag-danger">INFECTADO</span>
+          <h3>Científico y Granjero Infectado</h3>
+          <p>El Científico libera nubes tóxicas de esporas al caer; el Granjero lanza terrones de tierra que ciegan temporalmente a su presa.</p>
+        </div>
+      </article>
+
+      <article class="mc-card faction-card" data-category="infected">
+        <img src="assets/mob-infected.png" alt="Bombero Infectado" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag tag-danger">VARIANTE EXTREMA</span>
+          <h3>Bombero del Nether</h3>
+          <p>Golpea con un extintor pesado y provoca reacciones explosivas críticas según el entorno en el que sea derrotado.</p>
+        </div>
+      </article>
+
+      <article class="mc-card faction-card" data-category="bosses">
+        <img src="assets/boss-ignifugo.png" alt="El Gran Ignífugo" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag tag-gold">JEFE</span>
+          <h3>El Gran Ignífugo</h3>
+          <p>Una colosal amenaza mutada que domina el fuego y exige equipo táctico completo y estrategia de combate para ser derrotado.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Inicio</a>
+      <a href="lore.html">Lore y Mundo</a>
+      <a href="factions.html">Facciones</a>
+      <a href="changelog.html">Novedades</a>
+    </div>
+    <p>© 2026 AnimaliaCraft SMP · Creado por Sebas28YT.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

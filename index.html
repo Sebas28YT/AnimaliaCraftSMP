@@ -1,102 +1,92 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>BlockyCode — Aprende Programación</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #0f0f0f;
-            color: #fff;
-            line-height: 1.6;
-        }
-
-        header {
-            background: #1a1a1a;
-            padding: 20px;
-            text-align: center;
-            border-bottom: 3px solid #00ff88;
-        }
-
-        h1 {
-            margin: 0;
-            font-size: 2.4rem;
-            color: #00ff88;
-            text-shadow: 0 0 10px #00ff88;
-        }
-
-        p {
-            font-size: 1.1rem;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: auto;
-            padding: 30px;
-        }
-
-        .card {
-            background: #151515;
-            padding: 20px;
-            margin: 20px 0;
-            border-left: 4px solid #00ff88;
-            border-radius: 6px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 15px;
-            background: #111;
-            margin-top: 40px;
-            border-top: 2px solid #00ff88;
-        }
-
-        a {
-            color: #00ff88;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        a:hover {
-            text-shadow: 0 0 8px #00ff88;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnimaliaCraft SMP — Sitio Oficial</title>
+  <link rel="icon" href="assets/icon.png" type="image/png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="assets/icon.png" alt="ACSMP Icon" onerror="this.style.display='none'" />
+      <span>ANIMALIA CRAFT SMP</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle">☰</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="lore.html">Lore y Mundo</a></li>
+      <li><a href="factions.html">Facciones</a></li>
+      <li><a href="changelog.html">Novedades</a></li>
+    </ul>
+  </nav>
 
-<header>
-    <h1>BlockyCode</h1>
-    <p>Tu portal para aprender programación desde cero</p>
-</header>
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">ADD-ON DE HISTORIA & SUPERVIVENCIA · BEDROCK</div>
+      <h1>ANIMALIA CRAFT SMP</h1>
+      <p>
+        Tras la caída de los <em>Homo sapiens</em>, una nueva civilización se alzó sobre las ruinas.
+        Pero el brote biológico de la <strong>Eye Blossom</strong> amenaza con sumergir el mundo en una guerra total por la supervivencia.
+      </p>
+      <div class="hero-buttons">
+        <a href="lore.html" class="btn-mc">Explorar la Historia</a>
+        <a href="facciones.html" class="btn-mc btn-mc-secondary">Ver Facciones y Mobs</a>
+      </div>
+    </div>
+  </header>
 
-<div class="container">
-    <div class="card">
-        <h2>👾 Bienvenido</h2>
-        <p>Esta es mi primera página web hecha con GitHub Pages.  
-        Aquí aprenderás programación con una vibra gamer y cero aburrimiento.</p>
+  <section class="section">
+    <div class="section-header">
+      <h2>¿QUÉ ES ANIMALIA CRAFT SMP?</h2>
+      <p>Un proyecto narrativo y técnico creado desde cero para transformar Minecraft Bedrock en un mundo vivo, táctico y post-apocalíptico.</p>
     </div>
 
-    <div class="card">
-        <h2>💻 Lenguajes que enseñamos</h2>
-        <ul>
-            <li>Python — fácil y poderoso</li>
-            <li>HTML — la estructura del universo web</li>
-            <li>CSS — los skins de las páginas</li>
-        </ul>
+    <div class="grid-3">
+      <article class="mc-card">
+        <img src="assets/lore-spawn.jpg" alt="Complejo SPAWN" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag">HISTORIA PROFUNDA</span>
+          <h3>El Misterio de S.P.A.W.N.</h3>
+          <p>Descubre qué ocurrió realmente con los humanos y cómo el experimento de la Eye Blossom desencadenó la infección global.</p>
+          <a href="lore.html" class="btn-mc">Leer Lore</a>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <img src="assets/mob-survivors.png" alt="Supervivientes" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag">IA TÁCTICA</span>
+          <h3>Civilización vs. Infectados</h3>
+          <p>Enfréntate a variantes climáticas con mecánicas únicas (mixups explosivos, embestidas y esporas) o lucha junto a los escuadrones supervivientes.</p>
+          <a href="facciones.html" class="btn-mc">Ver Facciones</a>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <img src="assets/boss-ignifugo.png" alt="Actualizaciones" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag tag-gold">EN DESARROLLO</span>
+          <h3>Biomas, Armas y Jefes</h3>
+          <p>Explora los bosques de Ébano, equípate con armaduras balísticas tácticas y prepárate para enfrentar a jefes como El Gran Ignífugo.</p>
+          <a href="changelog.html" class="btn-mc">Ver Changelog</a>
+        </div>
+      </article>
     </div>
+  </section>
 
-    <div class="card">
-        <h2>🟩 Próximamente</h2>
-        <p>Clases, proyectos, retos y un modo hardcore para quienes quieran volverse cracks.</p>
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Inicio</a>
+      <a href="lore.html">Lore y Mundo</a>
+      <a href="facciones.html">Facciones</a>
+      <a href="changelog.html">Novedades</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
     </div>
-</div>
+    <p>© 2026 AnimaliaCraft SMP · Creado por Sebas28YT. No afiliado con Mojang Studios.</p>
+  </footer>
 
-<footer>
-    Creado por Sebas28YT8780 • Powered by GitHub Pages
-</footer>
-
+  <script src="script.js"></script>
 </body>
 </html>

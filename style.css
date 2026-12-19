@@ -1,77 +1,441 @@
-/* --- Reset suave --- */
+@import url('https://googleapis.com');
+
+:root {
+  --bg-dark: #171615;
+  --bg-darker: #0f0e0e;
+  --bg-card: #262423;
+  --bg-card-hover: #312f2d;
+  --mc-green: #3c8527;
+  --mc-green-light: #52a535;
+  --mc-green-dark: #2a641c;
+  --mc-green-shadow: #1d4d13;
+  --mc-accent: #f2c94c;
+  --mc-danger: #c0392b;
+  --text-main: #ffffff;
+  --text-muted: #b8b5b2;
+  --border-pixel: #3d3938;
+}
+
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-/* --- Fuente y colores --- */
 body {
-    background: #0e0e0e;
-    color: #e2e2e2;
-    font-family: "Segoe UI", sans-serif;
-    line-height: 1.6;
+  font-family: 'Noto Sans', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
 }
 
-/* --- Título principal --- */
-header {
-    text-align: center;
-    padding: 40px 20px;
+h1, h2, h3, .pixel-font {
+  font-family: 'Silkscreen', monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
-header h1 {
-    font-size: 3rem;
-    color: #00ff95;
-    text-shadow: 0 0 25px #00ff95;
+/* --- NAVBAR ESTILO MINECRAFT.NET --- */
+.navbar {
+  background-color: var(--bg-darker);
+  border-bottom: 4px solid #000;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 0 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 76px;
 }
 
-/* --- Contenedor general --- */
-.container {
-    max-width: 900px;
-    margin: auto;
-    padding: 20px;
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-family: 'Silkscreen', monospace;
+  font-weight: 700;
+  font-size: 1.1rem;
 }
 
-/* --- Tarjetas / secciones --- */
-.card {
-    background: #131313;
-    border: 1px solid #00ff95;
-    border-radius: 10px;
-    padding: 25px;
-    margin-bottom: 25px;
-    box-shadow: 0 0 15px rgba(0, 255, 149, 0.1);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+.nav-brand img {
+  height: 42px;
+  width: 42px;
+  image-rendering: pixelated;
+  border: 2px solid var(--border-pixel);
 }
 
-/* Efecto hover elegante */
-.card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 0 25px rgba(0, 255, 149, 0.2);
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 8px;
+  align-items: center;
 }
 
-/* --- Títulos de secciones --- */
-.card h2 {
-    margin-bottom: 15px;
-    font-size: 1.7rem;
-    color: #00ff95;
+.nav-links a,
+.nav-links .current-page {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 10px 16px;
+  text-transform: uppercase;
+  transition: 0.2s;
+  border-bottom: 3px solid transparent;
+  display: inline-block;
 }
 
-/* --- Listas --- */
-ul {
-    margin-left: 20px;
+.nav-links a:hover {
+  color: var(--text-main);
+  border-bottom: 3px solid var(--mc-green-light);
+  background-color: rgba(255, 255, 255, 0.04);
 }
 
-li {
-    margin-bottom: 6px;
+.nav-links .current-page {
+  color: var(--text-main);
+  border-bottom: 3px solid var(--mc-green-light);
+  cursor: default;
 }
 
-/* --- Responsive --- */
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 2.3rem;
-    }
+/* --- BOTÓN 3D VERDE MINECRAFT --- */
+.btn-mc {
+  display: inline-block;
+  background-color: var(--mc-green);
+  color: #fff;
+  font-family: 'Silkscreen', monospace;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-top: 4px solid var(--mc-green-light);
+  border-left: 4px solid var(--mc-green-light);
+  border-right: 4px solid var(--mc-green-dark);
+  border-bottom: 6px solid var(--mc-green-shadow);
+  text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  transition: transform 0.1s, background-color 0.15s;
+  text-transform: uppercase;
+  text-align: center;
+}
 
-    .card {
-        padding: 18px;
-    }
+.btn-mc:hover {
+  background-color: #46962e;
+  transform: translateY(-2px);
+}
+
+.btn-mc:active {
+  transform: translateY(2px);
+  border-bottom-width: 3px;
+}
+
+.btn-mc-secondary {
+  background-color: #363331;
+  border-top: 4px solid #524e4b;
+  border-left: 4px solid #524e4b;
+  border-right: 4px solid #242220;
+  border-bottom: 6px solid #141312;
+}
+
+.btn-mc-secondary:hover {
+  background-color: #45413f;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+  position: relative;
+  min-height: 82vh;
+  background: linear-gradient(to bottom, rgba(15, 14, 14, 0.55), var(--bg-dark)),
+              url('assets/hero-bg.jpg') center/cover no-repeat;
+  background-color: #1c241b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom: 6px solid #000;
+}
+
+.hero-content {
+  max-width: 820px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: var(--mc-green-dark);
+  border: 2px solid var(--mc-green-light);
+  padding: 6px 14px;
+  font-family: 'Silkscreen', monospace;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+  color: #d4f7c5;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  margin-bottom: 16px;
+  text-shadow: 4px 4px 0px #000;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: #e0dedc;
+  margin-bottom: 32px;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* --- CONTENEDORES Y SECCIONES --- */
+.section {
+  padding: 80px 6%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* --- TARJETAS DE BLOQUE --- */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.mc-card {
+  background-color: var(--bg-card);
+  border: 4px solid #000;
+  box-shadow: inset 0 4px 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s, background-color 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.mc-card:hover {
+  transform: translateY(-6px);
+  background-color: var(--bg-card-hover);
+}
+
+.mc-card-img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  background-color: #121110;
+  border-bottom: 4px solid #000;
+  image-rendering: pixelated;
+}
+
+.mc-card-body {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.tag {
+  display: inline-block;
+  font-family: 'Silkscreen', monospace;
+  font-size: 0.72rem;
+  padding: 4px 10px;
+  background-color: var(--mc-green);
+  color: #fff;
+  margin-bottom: 12px;
+  width: fit-content;
+}
+
+.tag-danger {
+  background-color: var(--mc-danger);
+}
+
+.tag-gold {
+  background-color: #b58918;
+}
+
+.mc-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.mc-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+/* --- PAGE BANNER (SUBPÁGINAS) --- */
+.page-banner {
+  background-color: #11100f;
+  border-bottom: 6px solid #000;
+  padding: 70px 6% 55px;
+  text-align: center;
+  background-image: radial-gradient(circle at center, rgba(60, 133, 39, 0.18), transparent 70%);
+}
+
+.page-banner h1 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin-bottom: 12px;
+  text-shadow: 3px 3px 0 #000;
+}
+
+.page-banner p {
+  color: var(--text-muted);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* --- FILTROS DE FACCIONES --- */
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  background: var(--bg-card);
+  color: var(--text-muted);
+  border: 3px solid #000;
+  padding: 10px 20px;
+  font-family: 'Silkscreen', monospace;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--mc-green);
+  color: #fff;
+}
+
+/* --- TIMELINE / CHANGELOG --- */
+.changelog-item {
+  background: var(--bg-card);
+  border: 4px solid #000;
+  padding: 28px;
+  margin-bottom: 24px;
+  border-left: 8px solid var(--mc-green-light);
+}
+
+.changelog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--border-pixel);
+  padding-bottom: 12px;
+}
+
+.changelog-list {
+  list-style: none;
+  padding-left: 4px;
+}
+
+.changelog-list li {
+  margin-bottom: 8px;
+  color: #dcd9d6;
+  padding-left: 20px;
+  position: relative;
+}
+
+.changelog-list li::before {
+  content: "▪";
+  color: var(--mc-green-light);
+  position: absolute;
+  left: 0;
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+/* --- FOOTER --- */
+footer {
+  background-color: var(--bg-darker);
+  border-top: 6px solid #000;
+  padding: 50px 6% 30px;
+  text-align: center;
+  color: var(--text-muted);
+  margin-top: 60px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: var(--mc-green-light);
+}
+
+/* --- MENÚ MÓVIL --- */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 2px solid var(--border-pixel);
+  color: #fff;
+  font-size: 1.4rem;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    background: var(--bg-darker);
+    border-bottom: 4px solid #000;
+    padding: 16px 0;
+  }
+  .nav-links.show {
+    display: flex;
+  }
 }
