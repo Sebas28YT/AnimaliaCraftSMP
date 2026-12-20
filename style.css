@@ -688,3 +688,12 @@ display: flex;
   color: var(--text-gray);
   font-size: 0.9rem;
 }
+.article-author img {
+  width: 130px;
+  height: 150px;
+  object-fit: contain;
+  border: none;
+  background: transparent;
+  margin-bottom: 10px;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.7));
+}
