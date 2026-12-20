@@ -3,43 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lore y Mundo — AnimaliaCraft SMP</title>
-  <link rel="icon" href="assets/icon.png" type="image/png" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <title>Lore y Crónicas — AnimaliaCraft SMP</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png?v=3" />
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
   <nav class="navbar">
-    <a href="index.html" class="nav-brand">
-      <img src="assets/icon.png" alt="ACSMP Icon" onerror="this.style.display='none'" />
-      <span>ANIMALIA CRAFT SMP</span>
-    </a>
+    <div class="nav-left">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/icon.png" alt="Logo ACSMP" onerror="this.style.display='none'" />
+        <span>ANIMALIA CRAFT SMP</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><span class="current-page">Lore y Mundo</span></li>
+        <li><a href="factions.html">Facciones</a></li>
+        <li><a href="changelog.html">Novedades</a></li>
+      </ul>
+    </div>
     <button class="menu-toggle" id="menu-toggle">☰</button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="index.html">Inicio</a></li>
-      <li><span class="current-page">Lore y Mundo</span></li>
-      <li><a href="factions.html">Facciones</a></li>
-      <li><a href="changelog.html">Novedades</a></li>
-    </ul>
   </nav>
 
   <header class="page-banner">
-    <h1>CRÓNICAS DE ANIMALIA CRAFT</h1>
-    <p>De la caída de los Homo sapiens al surgimiento de la civilización animal y el brote parasitario.</p>
+    <h1>CRÓNICAS DE ANIMALIA CRAFT SMP</h1>
+    <p>De la extinción de Homo sapiens y siete mil años de evolución hasta el Accidente de S.P.A.W.N.</p>
   </header>
 
   <section class="section">
+    <!-- CRÓNICA L.1 -->
+    <div class="section-header">
+      <span class="tag">ARCHIVO HISTÓRICO · L.1</span>
+      <h2>EL ORIGEN DE LA HUMANIDAD</h2>
+      <p>Dos humanidades, dos historias separadas por milenios y una entidad vegetal del Paleozoico.</p>
+    </div>
+
+    <div class="grid-3" style="margin-bottom: 70px;">
+      <article class="mc-card">
+        <div class="mc-card-body">
+          <span class="tag tag-danger">ERA PALEOZOICA</span>
+          <h3>I. La Eye Blossom y Homo sapiens</h3>
+          <p>Mucho antes de cualquier ciudad, la <strong>Eye Blossom</strong> desarrolló conciencia propia. Su influencia alteró el comportamiento de <em>Homo sapiens</em>, fomentando guerras y caos hasta provocar su extinción directa mientras los dioses observaban sin intervenir.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <div class="mc-card-body">
+          <span class="tag">7,000 AÑOS DE EVOLUCIÓN</span>
+          <h3>II. La Nueva Humanidad</h3>
+          <p>Tras desaparecer <em>Homo sapiens</em>, <strong>cerdos, vacas y ovejas</strong> evolucionaron durante aproximadamente siete mil años, desarrollando inteligencia, instituciones democráticas, ciencia avanzada y organizaciones militares propias.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <div class="mc-card-body">
+          <span class="tag tag-gold">EL LEGADO</span>
+          <h3>III. Un Pasado Desconocido</h3>
+          <p>La nueva civilización construyó un mundo complejo sin imaginar que bajo la superficie persistía la misma presencia antigua que había acabado con la primera humanidad.</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- EL ACCIDENTE DE SPAWN -->
     <div class="grid-2" style="align-items: center; margin-bottom: 70px;">
       <div>
-        <span class="tag">EL ORIGEN</span>
-        <h2 style="margin-bottom: 16px;">LA CAÍDA Y EL COMPLEJO S.P.A.W.N.</h2>
-        <p style="color: var(--text-muted); margin-bottom: 16px;">
-          Mucho antes de que la nueva civilización levantara sus ciudades, los <em>Homo sapiens</em> desaparecieron tras un colapso biológico ligado a la <strong>Eye Blossom</strong>. Sus registros sobrevivieron ocultos en notas dispersas por el mundo.
+        <span class="tag">ZONA CERO</span>
+        <h2 style="margin-bottom: 16px;">EL ACCIDENTE DE S.P.A.W.N.</h2>
+        <p style="color: var(--text-gray); margin-bottom: 14px;">
+          En el renovado complejo científico <strong>S.P.A.W.N.</strong>, el <strong>General Markus Robert</strong> obligó bajo amenaza de muerte al científico <strong>Zark Danniel</strong> a alterar químicamente la <strong>Eye Blossom</strong>.
         </p>
-        <p style="color: var(--text-muted); margin-bottom: 16px;">
-          Siglos después, las especies animales evolucionaron y construyeron una sociedad organizada con ciencia, agricultura y fuerzas militares. Sin embargo, las acciones de <strong>Robert</strong> dentro del complejo <strong>S.P.A.W.N.</strong> liberaron de nuevo el parásito sobre la superficie.
+        <p style="color: var(--text-gray); margin-bottom: 14px;">
+          La explosión desencadenó el brote irreversible. Mientras Zark era arrojado a las tuberías y mutaba en un simbionte inestable, el fontanero <strong>Henry Tusk</strong> quedaba atrapado en la explosión, logrando la simbiosis perfecta y despertando en el segundo piso protegido por las raíces.
         </p>
-        <p style="color: var(--text-muted);">
-          A medida que sobrevives cada día y descubres la verdad tras la infección, desbloquearás hitos clave de la historia como <strong>The Awakening</strong> y <strong>Parasitic Awareness</strong>.
+        <p style="color: var(--text-gray);">
+          En un mundo sin gobierno donde reina la impunidad del rencor, sobrevives como un ciudadano anónimo descubriendo notas y desbloqueando hitos como <strong>The Awakening</strong> y <strong>Parasitic Awareness</strong>.
         </p>
       </div>
       <div class="mc-card">
@@ -47,49 +83,143 @@
       </div>
     </div>
 
+    <!-- PERSONAJES PRINCIPALES -->
     <div class="section-header">
-      <h2>FIGURAS CLAVE DEL CONFLICTO</h2>
-      <p>Quienes marcan el destino del mundo tras el despertar en S.P.A.W.N.</p>
+      <h2>PROTAGONISTAS Y FIGURAS CLAVE</h2>
+      <p>Quienes marcaron el estallido del brote y el destino de los sobrevivientes.</p>
     </div>
 
-    <div class="grid-3">
+    <div class="grid-3" style="margin-bottom: 70px;">
       <article class="mc-card">
         <img src="assets/char-tusk.png" alt="Henry Tusk" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag">PROTAGONISTA</span>
+          <span class="tag">EXPERIMENTO PERFECTO</span>
           <h3>Henry Tusk</h3>
-          <p>Despertó sin recuerdos en las profundidades de S.P.A.W.N. Su supervivencia y sus recuerdos fragmentados son la clave para frenar el avance del brote.</p>
+          <p>Fontanero profesional contratado para cambiar tuberías de cobre por hierro en S.P.A.W.N. Tras el accidente obtuvo fuerza, reflejos y resistencia sobrehumanas manteniendo su mente y moral intactas.</p>
         </div>
       </article>
 
       <article class="mc-card">
-        <img src="assets/char-zark.png" alt="Zark" class="mc-card-img" />
+        <img src="assets/char-zark.png" alt="Zark Danniel" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag">SUPERVIVIENTE</span>
-          <h3>Zark</h3>
-          <p>Veterano endurecido en combate que lucha por proteger los asentamientos supervivientes frente a las hordas mutadas.</p>
+          <span class="tag tag-danger">EXPERIMENTO IMPERFECTO</span>
+          <h3>Zark Danniel</h3>
+          <p>Científico traicionado por Markus Robert. Tras ser corrompido por la simbiosis inestable, comprende el horror de la infección al notar dolor en los ojos de un infectado, redimiéndose y defendiendo la mortalidad.</p>
         </div>
       </article>
 
       <article class="mc-card">
-        <img src="assets/char-robert.png" alt="Robert" class="mc-card-img" />
+        <img src="assets/char-robert.png" alt="General Markus Robert" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag tag-danger">ANTAGONISTA</span>
-          <h3>Robert</h3>
-          <p>El responsable detrás de la catástrofe en S.P.A.W.N. Sus decisiones desencadenaron la liberación del parásito y sumieron el mundo en el caos.</p>
+          <span class="tag tag-gold">ANTAGONISTA</span>
+          <h3>General Markus Robert</h3>
+          <p>Mando militar que forzó los experimentos con la Eye Blossom y la creación de Koran. Tras caer su antigua base militar, opera desde una nueva base comandando a sus mercenarios.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <img src="assets/char-koran.png" alt="Koran" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag tag-danger">EXPERIMENTO FALLIDO</span>
+          <h3>Koran</h3>
+          <p>Con cicatrices profundas en ojo y pecho tras ser sujeto de experimentos forzados. Odia a Zark por no detenerlo y sirve a Robert buscando aprobación hasta su trágico choque contra El Gran Exégeta.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <img src="assets/char-jhonnathan.png" alt="Jhonnathan" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag">SOBREVIVIENTE DE LA BASE</span>
+          <h3>Jhonnathan</h3>
+          <p>Único sobreviviente de la antigua Base Militar tras quedar encerrado en la caseta de vigilancia vehicular. Amigo de Tusk y pieza clave para revelar los secretos de Robert.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <img src="assets/char-matthew.png" alt="Matthew" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag">GRANJERO</span>
+          <h3>Matthew</h3>
+          <p>Sobreviviente de La Granja. Encerró a sus tres compañeros infectados, se ocultó con su perro entre las pacas de heno y dejó una nota escrita antes de salir en busca de supervivientes.</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- LORE DE LAS VARIANTES INFECTADAS -->
+    <div class="section-header">
+      <h2>ORIGEN DE CADA VARIANTE INFECTADA</h2>
+      <p>Cada tipo de infectado en AnimaliaCraft SMP tiene una historia real detrás de su caída.</p>
+    </div>
+
+    <div class="grid-2">
+      <article class="mc-card">
+        <div class="mc-card-body">
+          <span class="tag tag-danger">LA CIUDAD</span>
+          <h3>Ciudadano y Científico Infectado</h3>
+          <p>Los científicos fueron infectados directamente en S.P.A.W.N. Uno de ellos huyó hacia <strong>La Ciudad</strong> buscando ayuda médica; nadie imaginó la gravedad de su estado y el brote terminó consumiendo a toda la población urbana.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <div class="mc-card-body">
+          <span class="tag tag-danger">LA BASE MILITAR</span>
+          <h3>Soldado Infectado</h3>
+          <p>Mordido durante un episodio de furia de Zark en S.P.A.W.N., un soldado logró correr hasta la Base Militar de noche, trepando con una escalera improvisada. Al manifestarse los síntomas adentro, contagió a toda la guarnición excepto a <strong>Jhonnathan</strong>.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <div class="mc-card-body">
+          <span class="tag tag-danger">REGIONES FRÍAS</span>
+          <h3>Soldado Invernal Infectado</h3>
+          <p>Creyéndose a salvo por el frío extremo, abrieron las puertas a su embajador oficial que regresaba infectado. Tras resistir usando fuego para descongelar y frenar a los enemigos, un pequeño grupo sobrevivió; los infectados actuales son exploradores que cayeron en expediciones posteriores.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <div class="mc-card-body">
+          <span class="tag tag-danger">REGIONES ÁRIDAS Y SULFUR CAVES</span>
+          <h3>Soldado Veraniego Infectado</h3>
+          <p>Advertidos a tiempo por su embajador, su base sobrevivió intacta. Sin embargo, tras perder su ganado ante lobos excavadores, enviaron partidas de búsqueda que quedaron expuestas a esporas mortales en las <strong>Sulfur Caves</strong>.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <div class="mc-card-body">
+          <span class="tag tag-danger">ESTACIÓN DE BOMBEROS</span>
+          <h3>Bombero Infectado</h3>
+                    <p>Un científico imprudente intentó crear una cura usando sangre de infectado y disparó una flecha con la nota <em>«Esta es mi prototipo de la cura»</em> hacia la estación de bomberos. La flecha atravesó a uno de ellos, desatando el contagio adentro.</p>
+        </div>
+      </article>
+
+      <article class="mc-card">
+        <div class="mc-card-body">
+          <span class="tag tag-danger">ZONAS COSTERAS</span>
+          <h3>Marine Infectado</h3>
+          <p>Un <strong>Barnacle</strong> devoró a un Ciudadano Infectado y mordió luego a un marine que intentó acariciarlo. Tras morir y ser enterrado, revivió durante la noche y atacó a su escuadrón mientras dormían; solo un embajador marine logró escapar hacia la base de los Soldados Veraniegos.</p>
         </div>
       </article>
     </div>
   </section>
 
   <footer>
-    <div class="footer-links">
-      <a href="index.html">Inicio</a>
-      <a href="factions.html">Facciones</a>
-      <a href="changelog.html">Novedades</a>
-      <a href="https://github.com" target="_blank">GitHub</a>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-studio">
+          <img src="assets/icon.png" alt="Sebas28YT" onerror="this.style.display='none'" />
+          <strong style="color: #fff; font-family: 'Silkscreen', monospace;">SEBAS28YT STUDIOS</strong>
+        </div>
+        <p>© 2026 AnimaliaCraft SMP · Creado por Sebas28YT.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="factions.html">Facciones</a></li>
+          <li><a href="changelog.html">Novedades</a></li>
+        </ul>
+      </div>
     </div>
-    <p>© 2026 AnimaliaCraft SMP · Creado por Sebas28YT.</p>
   </footer>
 
   <script src="script.js"></script>

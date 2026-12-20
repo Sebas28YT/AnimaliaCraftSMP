@@ -3,64 +3,103 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Novedades y Changelog — AnimaliaCraft SMP</title>
-  <link rel="icon" href="assets/icon.png" type="image/png" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <title>AnimaliaCraft SMP: Changelog Oficial Preliminar</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png?v=3" />
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
   <nav class="navbar">
-    <a href="index.html" class="nav-brand">
-      <img src="assets/icon.png" alt="ACSMP Icon" onerror="this.style.display='none'" />
-      <span>ANIMALIA CRAFT SMP</span>
-    </a>
+    <div class="nav-left">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/icon.png" alt="Logo ACSMP" onerror="this.style.display='none'" />
+        <span>ANIMALIA CRAFT SMP</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="lore.html">Lore y Mundo</a></li>
+        <li><a href="factions.html">Facciones</a></li>
+        <li><span class="current-page">Novedades</span></li>
+      </ul>
+    </div>
     <button class="menu-toggle" id="menu-toggle">☰</button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="lore.html">Lore y Mundo</a></li>
-      <li><a href="factions.html">Facciones</a></li>
-      <li><span class="current-page">Novedades</span></li>
-    </ul>
   </nav>
 
-  <header class="page-banner">
-    <h1>NOVEDADES Y CHANGELOG</h1>
-    <p>Registro oficial de avances técnicos, biomas, sistemas de supervivencia y contenido en desarrollo.</p>
-  </header>
+  <img src="assets/lore-spawn.jpg" alt="Laboratorio SPAWN Renovado" class="article-hero-img" />
+  <div class="article-tag-center"><span>CHANGELOG PRELIMINAR</span></div>
 
-  <section class="section">
-    <div class="changelog-item">
-      <div class="changelog-header">
-        <h3>EXPANSIÓN DE PROFESIONES, ÉBANO Y SUPERVIVENCIA</h3>
-        <span class="tag">EN DESARROLLO · DICIEMBRE 2026</span>
-      </div>
-      <ul class="changelog-list">
-        <li><strong>8 Profesiones del Mundo:</strong> Definición completa de Soldado, Soldado Invernal, Soldado Veraniego, Marine, Bombero, Científico, Granjero y Ciudadano, junto con sus variantes infectadas.</li>
-        <li><strong>Bioma y Set de Madera de Ébano:</strong> 21 estructuras de árboles naturales en Sabana, Jungla Dispersa y Badlands Boscosos, puertas dobles coordinadas, vallas, descortezado con partículas y texturas PBR.</li>
-        <li><strong>Sistema de Hidratación y Limoneros:</strong> Barra visual de sed en el HUD, cultivo de limoneros en 4 etapas y elaboración de limonada.</li>
-        <li><strong>Narrativa y Equipo:</strong> Sistema de notas escritas con interfaz personalizada, logros (<em>The Awakening</em>, <em>Parasitic Awareness</em>), armadura táctica de soldado, arco de infección y bate.</li>
-      </ul>
-    </div>
+  <main class="article-container">
+    <aside class="article-author">
+      <img src="assets/icon.png" alt="Sebas28YT" onerror="this.style.display='none'" />
+      <p><strong>Escrito por</strong><br />Sebas28YT</p>
+      <p style="margin-top: 8px;"><strong>Estado</strong><br />En desarrollo</p>
+    </aside>
 
-    <div class="changelog-item">
-      <div class="changelog-header">
-        <h3>ARQUITECTURA MULTICAPA Y OPTIMIZACIÓN</h3>
-        <span class="tag tag-gold">NÚCLEO TÉCNICO</span>
-      </div>
-      <ul class="changelog-list">
-        <li><strong>Sistema Multicapa de Texturas:</strong> Reducción del 75.5% en peso de texturas separando especies base, uniformes de profesión y detalles mediante Render Controllers.</li>
-        <li><strong>IA de Patrullas y Entorno:</strong> Patrullas de supervivientes con marcadores dinámicos y reemplazo completo de monstruos hostiles vanilla.</li>
+    <article class="article-body">
+      <h1>ANIMALIA CRAFT SMP — DOCUMENTO DE ACTUALIZACIÓN</h1>
+      <p class="article-lead">
+        Recopilación de sistemas implementados, arquitectura técnica, mejoras de IA y propuestas en evaluación para la próxima gran actualización de AnimaliaCraft SMP.
+      </p>
+
+      <h2>1 & 2. OPTIMIZACIÓN MULTICAPA (HABITANTES E INFECTADOS)</h2>
+      <ul>
+        <li><strong>Reducción del 75,5 % en texturas:</strong> De 110 texturas completas a solo 27 (22 bases de especie + 5 uniformes profesionales) mediante capas independientes (Especie, Profesión y Detalles).</li>
+        <li><strong>Ojos luminosos en infectados:</strong> Capas adicionales separadas (Capa 4 para cerdo/vaca y Capa 5 para oveja) para gestionar efectos de iluminación sin duplicar recursos.</li>
       </ul>
-    </div>
-  </section>
+
+      <h2>3 & 4. VARIANTES DE SOLDADOS Y ARMADURA TÁCTICA</h2>
+      <ul>
+        <li>Incorporación de <strong>Soldado, Soldado Invernal y Soldado Veraniego</strong> con uniformes de procedencia independientes del clima actual.</li>
+        <li><strong>Armadura de Soldado:</strong> Chaleco antibalas con alta protección y reducción de retroceso (<em>knockback</em>), obtenible matando Soldados Infectados, ganando simpatía de soldados, en botines o intercambios.</li>
+      </ul>
+
+      <h2>5. ÁRBOL DE ÉBANO Y CONJUNTO DE MADERA</h2>
+      <ul>
+        <li>Troncos negros con vetas e interior morado tipo obsidiana, alta <strong>resistencia a explosiones</strong>, puertas dobles con diseño propio y futura trampilla exclusiva.</li>
+        <li>Generación natural poco frecuente en <strong>Sabana, Junglas Dispersas y Tierras Baldías Boscosas</strong>.</li>
+      </ul>
+
+      <h2>6 & 7. LIMONERO EN 4 FASES Y SISTEMA DE HIDRATACIÓN</h2>
+      <ul>
+        <li><strong>Cultivo del Limonero:</strong> Brote, arbolito, árbol mediano (1,5 bloques) y árbol maduro que produce entre 1 y 4 limones y regresa a su penúltima fase tras cosecharse.</li>
+        <li><strong>Tres niveles de hidratación:</strong> Agua (máxima recuperación), <strong>Limonada</strong> (recuperación media) y <strong>Frutos</strong> como limones o manzanas (0,5 unidades de agua). Llegar a 0 aplica <strong>Lentitud</strong>.</li>
+      </ul>
+
+      <h2>8 & 9. IA AVANZADA DE SUPERVIVIENTES E INFECTADOS</h2>
+      <ul>
+        <li><strong>Supervivientes:</strong> Simpatía, formación de grupos, defensa cooperativa, llamado de ayuda, entrega de objetos, compartir comida y zonas de patrulla.</li>
+        <li><strong>Infectados:</strong> Llamado de ayuda con <em>power-up</em>, seguimiento memorial, potenciación nocturna y habilidades únicas (aturdimiento del Soldado, bolas de nieve del Invernal, efectos alterados del Científico; más propuestas en desarrollo para Ciudadano, Veraniego, Bombero con extintor y Marine con ancla <em>Spin</em> y <strong>Barnacles</strong>).</li>
+      </ul>
+
+      <h2>10 & 11. RENOVACIÓN DEL LABORATORIO S.P.A.W.N.</h2>
+      <ul>
+        <li>Estructura multinivel completada: Primer piso, Terraza exterior, Segundo piso de gran altura con escalera de caracol y balcón, Cuarto piso con terraza adicional y Quinto nivel de chimeneas.</li>
+      </ul>
+
+      <h2>12. CONTENIDO EN DESARROLLO Y PROPUESTAS FUTURAS</h2>
+      <ul>
+        <li>Sistemas experimentales aún no confirmados para esta versión: <strong>Sistema de temperatura</strong>, bloques verticales de construcción (<strong>Pletinas</strong> y <strong>Esquinas</strong>) y el secreto de la gran chimenea de S.P.A.W.N. (<strong>El Gran Ignífugo</strong>).</li>
+      </ul>
+    </article>
+  </main>
 
   <footer>
-    <div class="footer-links">
-      <a href="index.html">Inicio</a>
-      <a href="lore.html">Lore y Mundo</a>
-      <a href="factions.html">Facciones</a>
-      <a href="https://github.com" target="_blank">GitHub</a>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-studio">
+          <img src="assets/icon.png" alt="Sebas28YT" onerror="this.style.display='none'" />
+          <strong style="color: #fff; font-family: 'Silkscreen', monospace;">SEBAS28YT STUDIOS</strong>
+        </div>
+        <p>© 2026 AnimaliaCraft SMP · Creado por Sebas28YT.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="lore.html">Lore y Mundo</a></li>
+          <li><a href="factions.html">Facciones</a></li>
+        </ul>
+      </div>
     </div>
-    <p>© 2026 AnimaliaCraft SMP · Creado por Sebas28YT.</p>
   </footer>
 
   <script src="script.js"></script>

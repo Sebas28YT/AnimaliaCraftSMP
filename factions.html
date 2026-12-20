@@ -3,36 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Facciones y Profesiones — AnimaliaCraft SMP</title>
-  <link rel="icon" href="assets/icon.png" type="image/png" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <title>Facciones, Profesiones y Mobs — AnimaliaCraft SMP</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png?v=3" />
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
   <nav class="navbar">
-    <a href="index.html" class="nav-brand">
-      <img src="assets/icon.png" alt="ACSMP Icon" onerror="this.style.display='none'" />
-      <span>ANIMALIA CRAFT SMP</span>
-    </a>
+    <div class="nav-left">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/icon.png" alt="Logo ACSMP" onerror="this.style.display='none'" />
+        <span>ANIMALIA CRAFT SMP</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="lore.html">Lore y Mundo</a></li>
+        <li><span class="current-page">Facciones</span></li>
+        <li><a href="changelog.html">Novedades</a></li>
+      </ul>
+    </div>
     <button class="menu-toggle" id="menu-toggle">☰</button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="lore.html">Lore y Mundo</a></li>
-      <li><span class="current-page">Facciones</span></li>
-      <li><a href="changelog.html">Novedades</a></li>
-    </ul>
   </nav>
 
   <header class="page-banner">
     <h1>FACCIONES, PROFESIONES Y AMENAZAS</h1>
-    <p>Las 8 profesiones de la civilización animal, sus contrapartes infectadas por clima y el equipo de supervivencia.</p>
+    <p>IA cooperativa avanzada, habilidades tácticas por variante infectada, Barnacles y entidades colosales.</p>
   </header>
 
   <section class="section">
     <div class="filter-bar">
       <button class="filter-btn active" data-filter="all">Todos</button>
       <button class="filter-btn" data-filter="survivors">Las 8 Profesiones</button>
-      <button class="filter-btn" data-filter="infected">Infectados</button>
-      <button class="filter-btn" data-filter="arsenal">Armas y Jefes</button>
+      <button class="filter-btn" data-filter="infected">Infectados y Barnacles</button>
+      <button class="filter-btn" data-filter="bosses">Jefes</button>
+      <button class="filter-btn" data-filter="arsenal">Arsenal y Equipo</button>
     </div>
 
     <div class="grid-3">
@@ -40,63 +43,63 @@
       <article class="mc-card faction-card" data-category="survivors">
         <img src="assets/prof-soldier.png" alt="Soldado" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag">DIVISIÓN MILITAR</span>
+          <span class="tag">MILITAR</span>
           <h3>Soldado</h3>
-          <p>Infantería estándar equipada con casco de acero, audífonos tácticos y chaleco porta-placas. Patrulla rutas y defiende asentamientos.</p>
+          <p>Infantería con casco táctico y chaleco antibalas. Patrulla zonas asignadas, defiende en grupo y entrega piezas de armadura si ganas su simpatía.</p>
         </div>
       </article>
 
       <article class="mc-card faction-card" data-category="survivors">
         <img src="assets/prof-winter-soldier.png" alt="Soldado Invernal" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag">DIVISIÓN ÁRTICA</span>
+          <span class="tag">MILITAR ÁRTICO</span>
           <h3>Soldado Invernal</h3>
-          <p>Especialista desplegado en biomas nevados y taigas frías, equipado con uniforme térmico para resistir temperaturas extremas.</p>
+          <p>Conserva su uniforme térmico de procedencia sin importar el clima al que se desplace como símbolo de respeto a su origen.</p>
         </div>
       </article>
 
       <article class="mc-card faction-card" data-category="survivors">
         <img src="assets/prof-summer-soldier.png" alt="Soldado Veraniego" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag">DIVISIÓN ÁRIDA</span>
+          <span class="tag">MILITAR ÁRIDO</span>
           <h3>Soldado Veraniego</h3>
-          <p>Unidad táctica adaptada a desiertos, sabanas y badlands cálidos, preparada para el combate bajo calor intenso.</p>
+          <p>Unidad adaptada a regiones cálidas y desérticas con uniforme ligero distintivo.</p>
         </div>
       </article>
 
       <article class="mc-card faction-card" data-category="survivors">
         <img src="assets/prof-marine.png" alt="Marine" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag">FUERZAS NAVALES</span>
+          <span class="tag">NAVAL</span>
           <h3>Marine</h3>
-          <p>Combatiente anfibio entrenado para operaciones costeras, ríos y zonas inundadas donde la infantería común pierde movilidad.</p>
+          <p>Fuerza costera que actuó como cuerpo de embajadores entre regiones antes del brote.</p>
         </div>
       </article>
 
       <article class="mc-card faction-card" data-category="survivors">
         <img src="assets/prof-firefighter.png" alt="Bombero" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag">RESCATE & RIESGO</span>
+          <span class="tag">RESCATE</span>
           <h3>Bombero</h3>
-          <p>Equipado con traje ignífugo pesado y herramientas de contención para sobrevivir a incendios y zonas de calor extremo.</p>
+          <p>Especialista de estación equipado con traje ignífugo pesado para entornos de alto riesgo.</p>
         </div>
       </article>
 
       <article class="mc-card faction-card" data-category="survivors">
         <img src="assets/prof-scientist.png" alt="Científico" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag">INVESTIGACIÓN</span>
+          <span class="tag">CIENCIA Y MEDICINA</span>
           <h3>Científico</h3>
-          <p>Analiza muestras de la Eye Blossom y los registros biológicos de S.P.A.W.N. buscando comprender y frenar el parásito.</p>
+          <p>En ACSMP no existen médicos separados: los científicos dominan biología, química y medicina para asistir a su comunidad.</p>
         </div>
       </article>
 
       <article class="mc-card faction-card" data-category="survivors">
         <img src="assets/prof-farmer.png" alt="Granjero" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag">ABASTECIMIENTO</span>
+          <span class="tag">AGRICULTURA</span>
           <h3>Granjero</h3>
-          <p>Cultiva alimentos y árboles frutales como el limonero, manteniendo hidratada y abastecida a la población superviviente.</p>
+          <p>Cultivan alimentos y limoneros, compartiendo comida y recursos con los grupos de supervivientes.</p>
         </div>
       </article>
 
@@ -105,49 +108,78 @@
         <div class="mc-card-body">
           <span class="tag">POBLACIÓN CIVIL</span>
           <h3>Ciudadano</h3>
-          <p>Habitantes de las distintas especies (vaca, cerdo y oveja) que buscan sobrevivir y refugiarse ante la expansión de los infectados.</p>
+          <p>Habitantes de cerdo, vaca y oveja con IA social: forman grupos, piden ayuda y protegen al más necesitado.</p>
         </div>
       </article>
 
-      <!-- INFECTADOS -->
+      <!-- INFECTADOS Y HABILIDADES -->
       <article class="mc-card faction-card" data-category="infected">
-        <img src="assets/mob-infected.png" alt="Hordas Infectadas" class="mc-card-img" />
+        <img src="assets/mob-infected.png" alt="Soldado y Científico Infectado" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag tag-danger">PARÁSITO ACTIVO</span>
-          <h3>Infectados por Profesión y Clima</h3>
-          <p>Cuando el parásito toma el control, cada profesión conserva habilidades mortales: embestidas aturdidoras (!), nubes de esporas tóxicas, proyectiles cegadores y explosiones por entorno.</p>
+          <span class="tag tag-danger">COMBATE ACTIVO</span>
+          <h3>Soldado, Invernal y Científico Infectado</h3>
+          <p>Con llamado de ayuda, seguimiento memorial y potenciación nocturna: el <strong>Soldado</strong> aturde con lentitud extrema, el <strong>Invernal</strong> lanza bolas de nieve teledirigidas y el <strong>Científico</strong> aplica veneno, debilidad y lentitud.</p>
         </div>
       </article>
 
-      <!-- ARMAS Y JEFES -->
-      <article class="mc-card faction-card" data-category="arsenal">
-        <img src="assets/item-bat.png" alt="Bate y Armadura Táctica" class="mc-card-img" />
+      <article class="mc-card faction-card" data-category="infected">
+        <img src="assets/mob-infected.png" alt="Bombero y Marine Infectado" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag tag-gold">ARSENAL</span>
-          <h3>Armadura Táctica, Arco Infeccioso y Bate</h3>
-          <p>Equípate con el set militar completo, experimenta con el arco de flechas parasitarias o empuña un Bate clásico para el combate cuerpo a cuerpo.</p>
+          <span class="tag tag-gold">HABILIDADES EN DESARROLLO</span>
+          <h3>Bombero, Marine Infectado y Barnacles</h3>
+          <p>Propuestas en desarrollo: el <strong>Bombero</strong> (el más pesado y letal) golpea con extintor o ciega a distancia; el <strong>Marine</strong> gira su ancla (<em>Spin</em>) e invoca <strong>Barnacles</strong> acuáticos.</p>
         </div>
       </article>
 
-      <article class="mc-card faction-card" data-category="arsenal">
+      <!-- JEFES -->
+      <article class="mc-card faction-card" data-category="bosses">
+        <img src="assets/boss-exegeta.png" alt="El Gran Exégeta" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag tag-danger">DIOS-JUEZ · JEFE</span>
+          <h3>El Gran Exégeta</h3>
+          <p>Criatura colosal y el ser más poderoso de todos. Defensor extremo de la divinidad cuyo veredicto es exterminar toda vida mortal, chocando contra Zark Danniel.</p>
+        </div>
+      </article>
+
+      <article class="mc-card faction-card" data-category="bosses">
         <img src="assets/boss-ignifugo.png" alt="El Gran Ignífugo" class="mc-card-img" />
         <div class="mc-card-body">
-          <span class="tag tag-danger">JEFE</span>
+          <span class="tag tag-gold">SECRETO DE S.P.A.W.N.</span>
           <h3>El Gran Ignífugo</h3>
-          <p>Una colosal aberración ígnea que domina el fuego y pone a prueba todo el equipo táctico y la resistencia de los supervivientes.</p>
+          <p>Amenaza natural ligada a la gran chimenea del quinto nivel del laboratorio S.P.A.W.N., contemplado para una futura actualización.</p>
+        </div>
+      </article>
+
+      <!-- ARSENAL -->
+      <article class="mc-card faction-card" data-category="arsenal">
+        <img src="assets/item-bat.png" alt="Armadura de Soldado y Bate" class="mc-card-img" />
+        <div class="mc-card-body">
+          <span class="tag">EQUIPO TÁCTICO</span>
+          <h3>Armadura de Soldado, Arco Infeccioso y Bate</h3>
+          <p>Chaleco antibalas con alta protección y resistencia al <em>knockback</em> (obtenible por simpatía, botín, tradeo o Soldados Infectados), junto con el Arco de Infección y el Bate.</p>
         </div>
       </article>
     </div>
   </section>
 
   <footer>
-    <div class="footer-links">
-      <a href="index.html">Inicio</a>
-      <a href="lore.html">Lore y Mundo</a>
-      <a href="changelog.html">Novedades</a>
-      <a href="https://github.com" target="_blank">GitHub</a>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-studio">
+          <img src="assets/icon.png" alt="Sebas28YT" onerror="this.style.display='none'" />
+          <strong style="color: #fff; font-family: 'Silkscreen', monospace;">SEBAS28YT STUDIOS</strong>
+        </div>
+        <p>© 2026 AnimaliaCraft SMP · Creado por Sebas28YT.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="lore.html">Lore y Mundo</a></li>
+          <li><a href="changelog.html">Novedades</a></li>
+        </ul>
+      </div>
     </div>
-    <p>© 2026 AnimaliaCraft SMP · Creado por Sebas28YT.</p>
   </footer>
 
   <script src="script.js"></script>

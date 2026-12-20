@@ -1,19 +1,18 @@
 @import url('https://googleapis.com');
 
 :root {
-  --bg-dark: #171615;
-  --bg-darker: #0f0e0e;
-  --bg-card: #262423;
-  --bg-card-hover: #312f2d;
+  --bg-page: #171615;
+  --bg-section-alt: #262423;
+  --bg-nav: rgba(18, 17, 16, 0.94);
+  --bg-footer: #11100f;
   --mc-green: #3c8527;
-  --mc-green-light: #52a535;
-  --mc-green-dark: #2a641c;
-  --mc-green-shadow: #1d4d13;
-  --mc-accent: #f2c94c;
-  --mc-danger: #c0392b;
-  --text-main: #ffffff;
-  --text-muted: #b8b5b2;
-  --border-pixel: #3d3938;
+  --mc-green-hover: #499d30;
+  --mc-green-border: #6bc349;
+  --mc-gold: #f2c94c;
+  --mc-red: #c0392b;
+  --text-white: #ffffff;
+  --text-gray: #b5b2af;
+  --border-subtle: #383533;
 }
 
 * {
@@ -24,205 +23,603 @@
 
 body {
   font-family: 'Noto Sans', sans-serif;
-  background-color: var(--bg-dark);
-  color: var(--text-main);
-  line-height: 1.6;
+  background-color: var(--bg-page);
+  color: var(--text-white);
+  line-height: 1.55;
   overflow-x: hidden;
 }
 
-h1, h2, h3, .pixel-font {
+h1, h2, h3, h4, .mc-font {
   font-family: 'Silkscreen', monospace;
-  letter-spacing: 1px;
   text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
-/* --- NAVBAR ESTILO MINECRAFT.NET --- */
+/* --- NAVBAR TRASLÚCIDA FIJA ESTILO MINECRAFT.NET --- */
 .navbar {
-  background-color: var(--bg-darker);
-  border-bottom: 4px solid #000;
+  background-color: var(--bg-nav);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #000;
   position: sticky;
   top: 0;
   z-index: 1000;
-  padding: 0 5%;
+  padding: 0 4%;
+  height: 70px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 76px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 32px;
 }
 
 .nav-brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   text-decoration: none;
-  color: var(--text-main);
+  color: #fff;
   font-family: 'Silkscreen', monospace;
   font-weight: 700;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
 }
 
 .nav-brand img {
-  height: 42px;
-  width: 42px;
+  height: 36px;
+  width: 36px;
   image-rendering: pixelated;
-  border: 2px solid var(--border-pixel);
 }
 
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 8px;
+  gap: 22px;
   align-items: center;
 }
 
 .nav-links a,
 .nav-links .current-page {
   text-decoration: none;
-  color: var(--text-muted);
+  color: #e0dedc;
+  font-size: 0.85rem;
   font-weight: 700;
-  font-size: 0.9rem;
-  padding: 10px 16px;
   text-transform: uppercase;
-  transition: 0.2s;
-  border-bottom: 3px solid transparent;
-  display: inline-block;
+  letter-spacing: 0.5px;
+  transition: color 0.15s;
 }
 
 .nav-links a:hover {
-  color: var(--text-main);
-  border-bottom: 3px solid var(--mc-green-light);
-  background-color: rgba(255, 255, 255, 0.04);
+  color: var(--mc-green-border);
 }
 
 .nav-links .current-page {
-  color: var(--text-main);
-  border-bottom: 3px solid var(--mc-green-light);
+  color: var(--mc-green-border);
   cursor: default;
 }
 
-/* --- BOTÓN 3D VERDE MINECRAFT --- */
-.btn-mc {
+.btn-nav-cta {
+  border: 2px solid var(--mc-green-border);
+  color: var(--mc-green-border);
+  padding: 8px 16px;
+  font-family: 'Silkscreen', monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: 0.15s;
+}
+
+.btn-nav-cta:hover {
+  background-color: var(--mc-green);
+  color: #fff;
+}
+
+/* --- FRANJA DE ANUNCIO SUPERIOR (COMO LA DE OFERTAS) --- */
+.top-promo-bar {
+  background-color: #201e1d;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: center;
+  padding: 10px 16px;
+  font-size: 0.85rem;
+  color: #dcd9d6;
+}
+
+.top-promo-bar a {
+  color: var(--mc-green-border);
+  font-weight: 700;
+  text-decoration: underline;
+  margin-left: 6px;
+}
+
+/* --- HERO BANNER PANORÁMICO --- */
+.hero-banner {
+  position: relative;
+  min-height: 520px;
+  background: linear-gradient(90deg, rgba(15, 14, 14, 0.88) 0%, rgba(15, 14, 14, 0.45) 55%, rgba(15, 14, 14, 0.2) 100%),
+              url('assets/lore-spawn.jpg') center/cover no-repeat;
+  background-color: #1c221b;
+  display: flex;
+  align-items: center;
+  padding: 60px 6%;
+  border-bottom: 4px solid #000;
+}
+
+.hero-box {
+  max-width: 580px;
+}
+
+.hero-tag-box {
+  display: inline-block;
+  border: 2px solid var(--mc-gold);
+  color: var(--mc-gold);
+  font-family: 'Silkscreen', monospace;
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  margin-bottom: 14px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-box h1 {
+  font-size: clamp(2.1rem, 4.5vw, 3.3rem);
+  line-height: 1.15;
+  margin-bottom: 16px;
+  text-shadow: 3px 3px 0 #000;
+}
+
+.hero-box p {
+  font-size: 1.05rem;
+  color: #e6e4e2;
+  margin-bottom: 28px;
+}
+
+.btn-mc-solid {
   display: inline-block;
   background-color: var(--mc-green);
   color: #fff;
   font-family: 'Silkscreen', monospace;
+  font-size: 0.9rem;
   font-weight: 700;
-  font-size: 0.95rem;
+  padding: 14px 26px;
   text-decoration: none;
-  padding: 14px 28px;
-  border-top: 4px solid var(--mc-green-light);
-  border-left: 4px solid var(--mc-green-light);
-  border-right: 4px solid var(--mc-green-dark);
-  border-bottom: 6px solid var(--mc-green-shadow);
-  text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.6);
-  cursor: pointer;
-  transition: transform 0.1s, background-color 0.15s;
-  text-transform: uppercase;
-  text-align: center;
+  border-top: 3px solid var(--mc-green-border);
+  border-bottom: 4px solid #1e4d12;
+  transition: 0.15s;
 }
 
-.btn-mc:hover {
-  background-color: #46962e;
+.btn-mc-solid:hover {
+  background-color: var(--mc-green-hover);
   transform: translateY(-2px);
 }
 
-.btn-mc:active {
-  transform: translateY(2px);
-  border-bottom-width: 3px;
+/* --- SECCIÓN NOTICIAS MÁS RECIENTES (ESTILO MINECRAFT.NET) --- */
+.news-section {
+  background-color: var(--bg-section-alt);
+  padding: 65px 6%;
+  border-bottom: 2px solid #000;
 }
 
-.btn-mc-secondary {
-  background-color: #363331;
-  border-top: 4px solid #524e4b;
-  border-left: 4px solid #524e4b;
-  border-right: 4px solid #242220;
-  border-bottom: 6px solid #141312;
+.section-title-center {
+  text-align: center;
+  margin-bottom: 36px;
 }
 
-.btn-mc-secondary:hover {
-  background-color: #45413f;
+.section-title-center h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 8px;
 }
 
-/* --- HERO SECTION --- */
-.hero {
+.section-title-center a {
+  color: var(--mc-green-border);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.news-card {
+  background-color: #181716;
+  text-decoration: none;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+  border: 1px solid #2e2c2a;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-card-img-wrap {
   position: relative;
-  min-height: 82vh;
-  background: linear-gradient(to bottom, rgba(15, 14, 14, 0.55), var(--bg-dark)),
-              url('assets/hero-bg.jpg') center/cover no-repeat;
-  background-color: #1c241b;
+  height: 145px;
+  background-color: #100f0e;
+  overflow: hidden;
+}
+
+.news-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: pixelated;
+  transition: transform 0.3s;
+}
+
+.news-card:hover .news-card-img-wrap img {
+  transform: scale(1.05);
+}
+
+.news-badge {
+  position: absolute;
+  bottom: 0;
+  left: 12px;
+  background-color: #fff;
+  color: #000;
+  font-family: 'Silkscreen', monospace;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 2px 8px;
+}
+
+.news-card-content {
+  padding: 16px 14px;
+}
+
+.news-card-content h3 {
+  font-family: 'Noto Sans', sans-serif;
+  text-transform: none;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* --- BARRA DE DESCARGA / ESTADO (COMO LA DEL CREEPER) --- */
+.download-strip {
+  max-width: 1320px;
+  margin: 34px auto 0;
+  border: 1px solid var(--border-subtle);
+  background-color: #1b1a19;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.download-strip-left {
   display: flex;
   align-items: center;
-  justify-content: center;
+  gap: 16px;
+}
+
+.download-strip-left img {
+  width: 44px;
+  height: 44px;
+  image-rendering: pixelated;
+}
+
+.download-strip-left h4 {
+  font-family: 'Noto Sans', sans-serif;
+  text-transform: none;
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.download-strip-left p {
+  font-size: 0.82rem;
+  color: var(--text-gray);
+}
+
+.btn-outline-white {
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 10px 18px;
+  text-decoration: none;
+  font-family: 'Silkscreen', monospace;
+  font-size: 0.78rem;
+  transition: 0.15s;
+}
+
+.btn-outline-white:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* --- SECCIÓN COLECCIONABLES / GALERÍA (COMO LA FOTO 2) --- */
+.collectibles-section {
+  background-color: #000;
+  padding: 70px 6%;
+  border-bottom: 1px solid #222;
+}
+
+.collectibles-layout {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.collectibles-info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 14px;
+}
+
+.collectibles-info p {
+  color: var(--text-gray);
+  font-size: 0.92rem;
+  margin-bottom: 18px;
+}
+
+.collectibles-info a {
+  color: var(--mc-green-border);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.collectibles-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+.wall-card {
+  background-color: #171615;
+  border: 1px solid #2c2a29;
+  text-decoration: none;
+  color: #fff;
+  display: block;
+}
+
+.wall-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.wall-card-body {
+  padding: 14px;
+}
+
+.wall-card-body span {
+  font-size: 0.7rem;
+  color: var(--text-gray);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.wall-card-body h4 {
+  font-family: 'Noto Sans', sans-serif;
+  text-transform: none;
+  font-size: 0.95rem;
+}
+
+/* --- VISTA ARTÍCULO / CHANGELOG (COMO LA FOTO 4) --- */
+.article-hero-img {
+  width: 100%;
+  max-width: 1120px;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  background-color: #111;
+}
+
+.article-tag-center {
   text-align: center;
-  padding: 60px 20px;
-  border-bottom: 6px solid #000;
+  margin-top: -14px;
+  margin-bottom: 24px;
 }
 
-.hero-content {
-  max-width: 820px;
+.article-tag-center span {
+  background-color: #fff;
+  color: #000;
+  font-family: 'Silkscreen', monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
 }
 
-.hero-badge {
-  display: inline-block;
-  background-color: var(--mc-green-dark);
-  border: 2px solid var(--mc-green-light);
-  padding: 6px 14px;
+.article-container {
+  max-width: 1040px;
+  margin: 0 auto 80px;
+  padding: 0 5%;
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 40px;
+}
+
+.article-author {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-gray);
+}
+
+.article-author img {
+  width: 68px;
+  height: 68px;
+  border: 2px solid var(--border-subtle);
+  margin-bottom: 10px;
+  image-rendering: pixelated;
+}
+
+.article-body h1 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  margin-bottom: 8px;
+}
+
+.article-lead {
+  color: var(--text-gray);
+  margin-bottom: 24px;
+  font-size: 1.05rem;
+}
+
+.article-body h2 {
+  font-size: 1.25rem;
+  margin: 28px 0 12px;
+  color: #fff;
+}
+
+.article-body ul {
+  padding-left: 22px;
+  color: #dcd9d6;
+}
+
+.article-body li {
+  margin-bottom: 8px;
+}
+
+/* --- FILTROS FACCIONES --- */
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.filter-btn {
+  background: #171615;
+  color: var(--text-gray);
+  border: 1px solid var(--border-subtle);
+  padding: 10px 18px;
   font-family: 'Silkscreen', monospace;
   font-size: 0.8rem;
-  margin-bottom: 20px;
-  color: #d4f7c5;
+  cursor: pointer;
 }
 
-.hero h1 {
-  font-size: clamp(2rem, 5vw, 3.4rem);
-  margin-bottom: 16px;
-  text-shadow: 4px 4px 0px #000;
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--mc-green);
+  color: #fff;
+  border-color: var(--mc-green-border);
 }
 
-.hero p {
-  font-size: 1.15rem;
-  color: #e0dedc;
-  margin-bottom: 32px;
-  max-width: 680px;
-  margin-inline: auto;
+/* --- FOOTER ESTILO MINECRAFT.NET (FOTO 2) --- */
+footer {
+  background-color: var(--bg-footer);
+  padding: 55px 6% 35px;
+  color: var(--text-gray);
+  font-size: 0.85rem;
 }
 
-.hero-buttons {
+.footer-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 32px;
+}
+
+.footer-studio {
   display: flex;
-  gap: 16px;
-  justify-content: center;
-  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
 }
 
-/* --- CONTENEDORES Y SECCIONES --- */
+.footer-studio img {
+  width: 48px;
+  height: 48px;
+  image-rendering: pixelated;
+}
+
+.footer-col h4 {
+font-family: 'Noto Sans', sans-serif;
+text-transform: none;
+color: #fff;
+margin-bottom: 12px;
+font-size: 0.95rem;
+}
+.footer-col ul {
+list-style: none;
+}
+.footer-col li {
+margin-bottom: 8px;
+}
+.footer-col a {
+color: var(--mc-green-border);
+text-decoration: none;
+}
+.footer-col a:hover {
+text-decoration: underline;
+}
+.menu-toggle {
+display: none;
+background: none;
+border: 1px solid var(--border-subtle);
+color: #fff;
+font-size: 1.3rem;
+padding: 6px 10px;
+cursor: pointer;
+}
+@media (max-width: 860px) {
+.collectibles-layout,
+.article-container,
+.footer-grid {
+grid-template-columns: 1fr;
+}
+.menu-toggle {
+display: block;
+}
+.nav-links {
+display: none;
+flex-direction: column;
+position: absolute;
+top: 70px;
+left: 0;
+width: 100%;
+background: #11100f;
+padding: 16px;
+border-bottom: 2px solid #000;
+}
+.nav-links.show {
+display: flex;
+}
+}
+/* --- ESTILOS PARA SUBPÁGINAS (LORE Y FACCIONES) --- */
+.page-banner {
+  background-color: #11100f;
+  border-bottom: 2px solid #000;
+  padding: 55px 6% 45px;
+  text-align: center;
+}
+
+.page-banner h1 {
+  font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+  margin-bottom: 10px;
+}
+
+.page-banner p {
+  color: var(--text-gray);
+  max-width: 680px;
+  margin: 0 auto;
+}
+
 .section {
-  padding: 80px 6%;
   max-width: 1280px;
   margin: 0 auto;
+  padding: 60px 6%;
 }
 
 .section-header {
   text-align: center;
-  margin-bottom: 50px;
-}
-
-.section-header h2 {
-  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
-  margin-bottom: 12px;
-  color: #fff;
-}
-
-.section-header p {
-  color: var(--text-muted);
-  max-width: 650px;
-  margin: 0 auto;
-}
-
-/* --- TARJETAS DE BLOQUE --- */
-.grid-3 {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 28px;
+  margin-bottom: 40px;
 }
 
 .grid-2 {
@@ -231,50 +628,51 @@ h1, h2, h3, .pixel-font {
   gap: 32px;
 }
 
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
 .mc-card {
-  background-color: var(--bg-card);
-  border: 4px solid #000;
-  box-shadow: inset 0 4px 0 rgba(255, 255, 255, 0.08);
-  overflow: hidden;
-  transition: transform 0.2s, background-color 0.2s;
+  background-color: #1f1d1c;
+  border: 1px solid var(--border-subtle);
   display: flex;
   flex-direction: column;
+  transition: transform 0.2s, border-color 0.2s;
 }
 
 .mc-card:hover {
-  transform: translateY(-6px);
-  background-color: var(--bg-card-hover);
+  transform: translateY(-4px);
+  border-color: var(--mc-green-border);
 }
 
 .mc-card-img {
   width: 100%;
-  height: 210px;
+  height: 190px;
   object-fit: cover;
   background-color: #121110;
-  border-bottom: 4px solid #000;
+  border-bottom: 1px solid var(--border-subtle);
   image-rendering: pixelated;
 }
 
 .mc-card-body {
-  padding: 24px;
+  padding: 20px;
   flex: 1;
-  display: flex;
-  flex-direction: column;
 }
 
 .tag {
   display: inline-block;
-  font-family: 'Silkscreen', monospace;
-  font-size: 0.72rem;
-  padding: 4px 10px;
   background-color: var(--mc-green);
   color: #fff;
-  margin-bottom: 12px;
-  width: fit-content;
+  font-family: 'Silkscreen', monospace;
+  font-size: 0.68rem;
+  padding: 3px 8px;
+  margin-bottom: 10px;
 }
 
 .tag-danger {
-  background-color: var(--mc-danger);
+  background-color: var(--mc-red);
 }
 
 .tag-gold {
@@ -282,160 +680,11 @@ h1, h2, h3, .pixel-font {
 }
 
 .mc-card h3 {
-  font-size: 1.25rem;
-  margin-bottom: 10px;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
 }
 
 .mc-card p {
-  color: var(--text-muted);
-  font-size: 0.95rem;
-  margin-bottom: 20px;
-  flex: 1;
-}
-
-/* --- PAGE BANNER (SUBPÁGINAS) --- */
-.page-banner {
-  background-color: #11100f;
-  border-bottom: 6px solid #000;
-  padding: 70px 6% 55px;
-  text-align: center;
-  background-image: radial-gradient(circle at center, rgba(60, 133, 39, 0.18), transparent 70%);
-}
-
-.page-banner h1 {
-  font-size: clamp(1.8rem, 4vw, 2.8rem);
-  margin-bottom: 12px;
-  text-shadow: 3px 3px 0 #000;
-}
-
-.page-banner p {
-  color: var(--text-muted);
-  max-width: 700px;
-  margin: 0 auto;
-}
-
-/* --- FILTROS DE FACCIONES --- */
-.filter-bar {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-bottom: 40px;
-}
-
-.filter-btn {
-  background: var(--bg-card);
-  color: var(--text-muted);
-  border: 3px solid #000;
-  padding: 10px 20px;
-  font-family: 'Silkscreen', monospace;
-  cursor: pointer;
-  font-size: 0.85rem;
-}
-
-.filter-btn.active,
-.filter-btn:hover {
-  background: var(--mc-green);
-  color: #fff;
-}
-
-/* --- TIMELINE / CHANGELOG --- */
-.changelog-item {
-  background: var(--bg-card);
-  border: 4px solid #000;
-  padding: 28px;
-  margin-bottom: 24px;
-  border-left: 8px solid var(--mc-green-light);
-}
-
-.changelog-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 16px;
-  border-bottom: 2px solid var(--border-pixel);
-  padding-bottom: 12px;
-}
-
-.changelog-list {
-  list-style: none;
-  padding-left: 4px;
-}
-
-.changelog-list li {
-  margin-bottom: 8px;
-  color: #dcd9d6;
-  padding-left: 20px;
-  position: relative;
-}
-
-.changelog-list li::before {
-  content: "▪";
-  color: var(--mc-green-light);
-  position: absolute;
-  left: 0;
-  font-size: 1.2rem;
-  line-height: 1.2;
-}
-
-/* --- FOOTER --- */
-footer {
-  background-color: var(--bg-darker);
-  border-top: 6px solid #000;
-  padding: 50px 6% 30px;
-  text-align: center;
-  color: var(--text-muted);
-  margin-top: 60px;
-}
-
-.footer-links {
-  display: flex;
-  justify-content: center;
-  gap: 24px;
-  margin-bottom: 20px;
-  flex-wrap: wrap;
-}
-
-.footer-links a {
-  color: var(--text-main);
-  text-decoration: none;
-  font-weight: 600;
+  color: var(--text-gray);
   font-size: 0.9rem;
-}
-
-.footer-links a:hover {
-  color: var(--mc-green-light);
-}
-
-/* --- MENÚ MÓVIL --- */
-.menu-toggle {
-  display: none;
-  background: none;
-  border: 2px solid var(--border-pixel);
-  color: #fff;
-  font-size: 1.4rem;
-  padding: 6px 12px;
-  cursor: pointer;
-}
-
-@media (max-width: 768px) {
-  .menu-toggle {
-    display: block;
-  }
-  .nav-links {
-    display: none;
-    flex-direction: column;
-    position: absolute;
-    top: 76px;
-    left: 0;
-    width: 100%;
-    background: var(--bg-darker);
-    border-bottom: 4px solid #000;
-    padding: 16px 0;
-  }
-  .nav-links.show {
-    display: flex;
-  }
 }

@@ -3,87 +3,201 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AnimaliaCraft SMP — Sitio Oficial</title>
-  <link rel="icon" href="assets/icon.png" type="image/png" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <title>Te damos la bienvenida al sitio oficial de AnimaliaCraft SMP</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png?v=3" />
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
   <nav class="navbar">
-    <a href="index.html" class="nav-brand">
-      <img src="assets/icon.png" alt="ACSMP Icon" onerror="this.style.display='none'" />
-      <span>ANIMALIA CRAFT SMP</span>
-    </a>
-    <button class="menu-toggle" id="menu-toggle">☰</button>
-    <ul class="nav-links" id="nav-links">
-      <li><span class="current-page">Inicio</span></li>
-      <li><a href="lore.html">Lore y Mundo</a></li>
-      <li><a href="factions.html">Facciones</a></li>
-      <li><a href="changelog.html">Novedades</a></li>
-    </ul>
+    <div class="nav-left">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/icon.png" alt="Logo ACSMP" onerror="this.style.display='none'" />
+        <span>ANIMALIA CRAFT SMP</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><span class="current-page">Inicio</span></li>
+        <li><a href="lore.html">Lore y Mundo</a></li>
+        <li><a href="factions.html">Facciones</a></li>
+        <li><a href="changelog.html">Novedades</a></li>
+      </ul>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px;">
+      <a href="changelog.html" class="btn-nav-cta">Última Versión ></a>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+    </div>
   </nav>
 
-  <header class="hero">
-    <div class="hero-content">
-      <div class="hero-badge">ADD-ON DE HISTORIA & SUPERVIVENCIA · BEDROCK</div>
-      <h1>ANIMALIA CRAFT SMP</h1>
+  <div class="top-promo-bar">
+    Explora el nuevo bioma de <strong>Bosque de Ébano</strong> resistente a explosiones y las 8 profesiones tácticas en desarrollo.
+    <a href="changelog.html">Ver notas de actualización</a>
+  </div>
+
+  <!-- HERO BANNER ESTILO MINECRAFT.NET -->
+  <header class="hero-banner">
+    <div class="hero-box">
+      <div class="hero-tag-box">ADD-ON DE HISTORIA · BEDROCK</div>
+      <h1>EL ACCIDENTE DE S.P.A.W.N.</h1>
       <p>
-        Tras la extinción de los <em>Homo sapiens</em>, una nueva civilización animal se alzó sobre las ruinas.
-        Pero el brote parasitario de la <strong>Eye Blossom</strong> y los actos de <strong>Robert</strong> han desatado una guerra total por la supervivencia.
+        Tras la alteración forzada de la <strong>Eye Blossom</strong> por órdenes del <strong>General Markus Robert</strong>, el mundo cayó en el caos. Sobrevive como un ciudadano anónimo día a día en un mundo sin gobierno en medio de la impunidad del rencor.
       </p>
-      <div class="hero-buttons">
-        <a href="lore.html" class="btn-mc">Explorar la Historia</a>
-        <a href="factions.html" class="btn-mc btn-mc-secondary">Ver Facciones y Mobs</a>
-      </div>
+      <a href="lore.html" class="btn-mc-solid">EXPLORAR HISTORIA ></a>
     </div>
   </header>
 
-  <section class="section">
-    <div class="section-header">
-      <h2>¿QUÉ ES ANIMALIA CRAFT SMP?</h2>
-      <p>Una experiencia narrativa y táctica creada desde cero para transformar Minecraft Bedrock en un mundo post-apocalíptico vivo.</p>
+  <!-- NOTICIAS MÁS RECIENTES -->
+  <section class="news-section">
+    <div class="section-title-center">
+      <h2>NOTICIAS MÁS RECIENTES</h2>
+      <a href="changelog.html">Ver todas las novedades →</a>
     </div>
 
-    <div class="grid-3">
-      <article class="mc-card">
-        <img src="assets/lore-spawn.jpg" alt="Complejo SPAWN" class="mc-card-img" />
-        <div class="mc-card-body">
-          <span class="tag">HISTORIA PROFUNDA</span>
-          <h3>El Misterio de S.P.A.W.N.</h3>
-          <p>Investiga las notas perdidas de los antiguos humanos, desbloquea logros narrativos como <em>The Awakening</em> y descubre qué desencadenó el brote.</p>
-          <a href="lore.html" class="btn-mc">Leer Lore</a>
+    <div class="news-grid">
+      <a href="lore.html" class="news-card">
+        <div class="news-card-img-wrap">
+          <img src="assets/lore-spawn.jpg" alt="Complejo SPAWN" />
+          <span class="news-badge">LORE</span>
         </div>
-      </article>
+        <div class="news-card-content">
+          <h3>El Accidente de S.P.A.W.N.: Tusk, Zark y Markus Robert</h3>
+        </div>
+      </a>
 
-      <article class="mc-card">
-        <img src="assets/mob-survivors.png" alt="Supervivientes" class="mc-card-img" />
-        <div class="mc-card-body">
-          <span class="tag">8 PROFESIONES & CLIMAS</span>
-          <h3>Civilización vs. Infectados</h3>
-          <p>Desde Soldados Invernales y Veraniegos hasta Marines y Bomberos: cada profesión y variante infectada tiene mecánicas únicas en combate.</p>
-          <a href="factions.html" class="btn-mc">Ver Facciones</a>
+      <a href="factions.html" class="news-card">
+        <div class="news-card-img-wrap">
+          <img src="assets/prof-soldier.png" alt="Las 8 Profesiones" />
+          <span class="news-badge">FACCIONES</span>
         </div>
-      </article>
+        <div class="news-card-content">
+          <h3>Las 8 profesiones: Soldados, Marines, Bomberos y más</h3>
+        </div>
+      </a>
 
-      <article class="mc-card">
-        <img src="assets/ebony-forest.jpg" alt="Bioma de Ébano" class="mc-card-img" />
-        <div class="mc-card-body">
-          <span class="tag tag-gold">SUPERVIVENCIA REAL</span>
-          <h3>Sed, Ébano y Equipo Táctico</h3>
-          <p>Gestiona tu barra de hidratación cultivando limoneros, explora los bosques de Ébano y equípate con armaduras militares o un confiable bate.</p>
-          <a href="changelog.html" class="btn-mc">Ver Novedades</a>
+      <a href="changelog.html" class="news-card">
+        <div class="news-card-img-wrap">
+          <img src="assets/ebony-forest.jpg" alt="Madera de Ébano" />
+          <span class="news-badge">BIOMAS</span>
         </div>
-      </article>
+        <div class="news-card-content">
+          <h3>21 variantes de árboles de Ébano resistentes a explosiones</h3>
+        </div>
+      </a>
+
+      <a href="factions.html" class="news-card">
+        <div class="news-card-img-wrap">
+          <img src="assets/mob-infected.png" alt="Infectados y Jefes" />
+          <span class="news-badge">AMENAZAS</span>
+        </div>
+        <div class="news-card-content">
+          <h3>El Gran Exégeta, Koran, El Gran Ignífugo y los Infectados</h3>
+        </div>
+      </a>
+
+      <a href="changelog.html" class="news-card">
+        <div class="news-card-img-wrap">
+          <img src="assets/item-bat.png" alt="Hidratación y Equipo" />
+          <span class="news-badge">SUPERVIVENCIA</span>
+        </div>
+        <div class="news-card-content">
+          <h3>Sistema de sed, limoneros, armadura táctica y bate</h3>
+        </div>
+      </a>
+    </div>
+
+    <div class="download-strip">
+      <div class="download-strip-left">
+        <img src="assets/icon.png" alt="Icono ACSMP" onerror="this.style.display='none'" />
+        <div>
+          <h4>¿Qué significa AnimaliaCraft SMP?</h4>
+          <p><strong>Animalia</strong> por los animales y personajes, <strong>Craft</strong> en referencia a Minecraft y <strong>SMP</strong> por la humanidad que lucha por sobrevivir.</p>
+        </div>
+      </div>
+      <a href="lore.html" class="btn-outline-white">LEER CRÓNICAS ></a>
+    </div>
+  </section>
+
+  <!-- SECCIÓN COLECCIONABLES / GALERÍA -->
+  <section class="collectibles-section">
+    <div class="collectibles-layout">
+      <div class="collectibles-info">
+        <h2>ARCHIVO VISUAL</h2>
+        <p>
+          Explora escenarios clave como el laboratorio S.P.A.W.N., la caída Base Militar y los protagonistas de la historia.
+        </p>
+        <a href="lore.html">Ver personajes y ubicaciones →</a>
+      </div>
+
+      <div class="collectibles-cards">
+        <a href="assets/lore-spawn.jpg" target="_blank" class="wall-card">
+          <img src="assets/lore-spawn.jpg" alt="Complejo SPAWN" />
+          <div class="wall-card-body">
+            <span>UBICACIÓN</span>
+            <h4>Laboratorio S.P.A.W.N.</h4>
+          </div>
+        </a>
+
+        <a href="assets/char-tusk.png" target="_blank" class="wall-card">
+          <img src="assets/char-tusk.png" alt="Henry Tusk" />
+          <div class="wall-card-body">
+            <span>EXPERIMENTO PERFECTO</span>
+            <h4>Henry Tusk</h4>
+          </div>
+        </a>
+
+        <a href="assets/char-zark.png" target="_blank" class="wall-card">
+          <img src="assets/char-zark.png" alt="Zark Danniel" />
+          <div class="wall-card-body">
+            <span>EXPERIMENTO IMPERFECTO</span>
+            <h4>Zark Danniel</h4>
+          </div>
+        </a>
+
+        <a href="assets/char-robert.png" target="_blank" class="wall-card">
+          <img src="assets/char-robert.png" alt="General Markus Robert" />
+          <div class="wall-card-body">
+            <span>ANTAGONISTA</span>
+            <h4>General Markus Robert</h4>
+          </div>
+        </a>
+      </div>
     </div>
   </section>
 
   <footer>
-    <div class="footer-links">
-      <a href="lore.html">Lore y Mundo</a>
-      <a href="factions.html">Facciones</a>
-      <a href="changelog.html">Novedades</a>
-      <a href="https://github.com" target="_blank">GitHub</a>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-studio">
+          <img src="assets/icon.png" alt="Sebas28YT" onerror="this.style.display='none'" />
+          <strong style="color: #fff; font-family: 'Silkscreen', monospace;">SEBAS28YT STUDIOS</strong>
+        </div>
+        <p>© 2026 AnimaliaCraft SMP. Proyecto independiente para Minecraft Bedrock Edition. No afiliado con Mojang Studios.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="lore.html">Lore y Mundo</a></li>
+          <li><a href="factions.html">Facciones y Profesiones</a></li>
+          <li><a href="changelog.html">Novedades</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Facciones</h4>
+        <ul>
+          <li><a href="factions.html">Las 8 Profesiones</a></li>
+          <li><a href="factions.html">Hordas Infectadas</a></li>
+          <li><a href="factions.html">Jefes y Arsenal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Comunidad</h4>
+        <ul>
+          <li><a href="https://github.com" target="_blank">GitHub Oficial</a></li>
+          <li><a href="lore.html">Archivo S.P.A.W.N.</a></li>
+        </ul>
+      </div>
     </div>
-    <p>© 2026 AnimaliaCraft SMP · Creado por Sebas28YT. No afiliado con Mojang Studios.</p>
   </footer>
 
   <script src="script.js"></script>
